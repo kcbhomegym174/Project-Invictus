@@ -1,0 +1,13 @@
+# Chiavi, file .env e cartelle generate
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+credentials*.json
+node_modules/
+.venv/
+venv/
+__pycache__/
+.next/
